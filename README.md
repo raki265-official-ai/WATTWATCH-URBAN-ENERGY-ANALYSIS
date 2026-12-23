@@ -222,11 +222,11 @@ The project uses a synthetic smart city energy dataset containing 1,000 daily me
 │
 ├── 📂 PowerBI
 │   ├── 📊 WattWatchDashboard.pbix
-├── 📂 Docs
+├── 📂 Summary
+│   ├── 📄 WattWatch_Case_Study.pdf
 │   ├── 📄 EnergyFindings.txt
 │   ├── 📄 QuickStart.txt
-│   ├── 📄 CSV_Setup.txt
-│   └── 📄 Energy_CSV.txt
+│   
 │
 └── 📝 README.md
 ```
