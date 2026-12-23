@@ -1,0 +1,7 @@
+WattWatch | 1,000 synthetic meter-days across 50 sampled dates in 2025
+- West used 21,448.30 kWh and reported outages on 10.5% of sampled meter-days. Check local supply lines and nearby meters first.
+- North also exceeded the five-zone averages for usage per meter-day and outage share. Include North in the next review after West.
+- Industrial meters accounted for 72,867.72 kWh (77.5% of consumption). Start a load review with West's M0016, the leading industrial meter.
+- The mean daily peak was 11.51 kWh on weekdays versus 9.50 on weekends. Gather hourly data before scheduling a load-shifting pilot.
+- M0015 had 8 faulty days and 6 outage days across 13 affected dates. Compare its logs with feeder data to separate meter problems from interruptions.
+- September had the largest sampled total at 9,938.46 kWh. Compare average daily use before making a capacity decision because months have different numbers of sampled dates.

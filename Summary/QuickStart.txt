@@ -1,0 +1,22 @@
+WattWatch | Urban Energy Consumption & Grid Reliability
+
+DATA
+Extract the project folder. Keep Dataset\SmartCityEnergy.csv available when refreshing.
+The dataset covers 50 sampled dates in 2025 for each of 20 meters.
+
+POWER BI
+Open PowerBI\WattWatchDashboard.pbit in Power BI Desktop.
+If prompted for the CSV, select Dataset\SmartCityEnergy.csv.
+To update the connection, use Transform Data > Energy > Source (gear) > Browse.
+Select Close & Apply. Clear the slicers on each page.
+The editable project opens from PowerBI\Project\WattWatch.pbip.
+Keep the report and semantic model folders together.
+
+CHECKS
+Energy overview: 93,980.95 kWh, 10.95 kWh mean peak, 1,804 meter-minutes, INR 665,210.13.
+Meter reliability: 20 meters, 32 fault days, 35 outage days, 3.50% outage share.
+M0015 leads with 13 affected days. Some subsets have fewer than eight meters.
+
+MYSQL 8
+Run SQL\SmartCity_SQL.sql for the initial load. Use SQL\EnergyAnalysis.sql for subsequent analysis.
+Review the seven CSV exports in Dataset\Query_Result.
