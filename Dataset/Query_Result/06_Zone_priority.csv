@@ -1,0 +1,6 @@
+Zone,kWh_per_meter_day,Outage_day_pct,Priority
+West,107.24,10.5,Review
+North,96.63,5.0,Review
+South,88.32,1.5,Monitor
+Central,94.56,0.5,Monitor
+East,83.16,0.0,Monitor

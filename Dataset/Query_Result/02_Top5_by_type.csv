@@ -1,0 +1,16 @@
+ConsumerType,MeterID,Zone,Total_kWh,PositionInType
+Commercial,M0015,West,3600.86,1
+Commercial,M0003,North,3238.16,2
+Commercial,M0019,Central,3107.98,3
+Commercial,M0007,South,2905.64,4
+Commercial,M0011,East,2752.69,5
+Industrial,M0016,West,16562.35,1
+Industrial,M0004,North,14942.75,2
+Industrial,M0020,Central,14719.88,3
+Industrial,M0008,South,13730.21,4
+Industrial,M0012,East,12912.53,5
+Residential,M0014,West,665.77,1
+Residential,M0013,West,619.32,2
+Residential,M0002,North,601.86,3
+Residential,M0018,Central,555.8,4
+Residential,M0001,North,542.25,5
